@@ -1,0 +1,5 @@
+{
+  "name": "LingoLift: English for A1-B1",
+  "description": "An interactive English learning app for A1-B1 students with AI-powered feedback for speaking and writing.",
+  "requestFramePermissions": ["microphone"]
+}
